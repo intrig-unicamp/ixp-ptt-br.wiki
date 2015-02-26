@@ -6,7 +6,7 @@
 
 **3.** The dataset initiates with the raw information collected on the previous step which is saved in txt files.
 
-**4.** Processing the extracted data to only contains usefull information, all corrupted/incorrect data is removed from the original files.
+**4.** Processing the extracted data to only contains useful information, all corrupted/incorrect data is removed from the original files.
 
 **5.** The processed data is parsed into selective modules which analyze the information required as input to different statistical information related to AS prepends, adjacencies, communities, degrees and graphs. 
 
