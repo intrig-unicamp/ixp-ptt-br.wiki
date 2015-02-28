@@ -1,6 +1,6 @@
 **Welcome to the IXP PTT (Brazil) characterization Project!**
 
-**Description of Data Sets and Code related to the Project:**
+**Description of Data Sets and Code:**
 
 See [README](https://github.com/intrig-unicamp/ixp-ptt-br/blob/master/README.md)
 
