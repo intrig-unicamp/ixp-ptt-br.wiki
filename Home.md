@@ -1,4 +1,4 @@
-***Welcome to the IXP PTT (Brazil) characterization Project***
+**Welcome to the IXP PTT (Brazil) characterization Project!**
 
 **Description of Data Sets and Code related to the Project:**
 
